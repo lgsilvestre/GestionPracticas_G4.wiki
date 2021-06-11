@@ -6,4 +6,16 @@ Dentro de este flujo al asesor se le relegan acciones que el mismo estudiante es
 
 Así mismo la plataforma busca estandarizar el proceso de práctica. Se integra que en un futuro las distintas escuelas puedan ser capaces de utilizar la plataforma con un flujo para ese entonces estandarizado.
 
+# Herramientas utilizadas:
+
+**Front End**
+     React 17.2
+     Template: https://demos.creative-tim.com/paper-dashboard-react/?_ga=2.21767032.2107002604.1623355620-2044946109.1623194032#/admin/dashboard
+
+**Back End**
+Se utiliza 
+     Codeigniter 4
+     PHP 7.3
+
+Comunicación entre ambos: Axios
 
