@@ -1,5 +1,7 @@
 # Herramientas utilizadas:
 
+## Se recomienda utilizar "Visual Studio Code"
+
 **Front End**
      React 17.2
 
@@ -19,3 +21,5 @@
 
 Comunicación entre ambos: Axios
 
+
+Agregar como instalar por consola todo.
