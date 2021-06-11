@@ -1,4 +1,4 @@
-# Una ves instaladas las herramientas que se utilizaran:
+# Una ves instalado composer y node js.
 
 **Paso a paso**
 
