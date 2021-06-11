@@ -3,9 +3,11 @@
 **Front End**
      React 17.2
 
+     Node js 14.07
+
      Template: https://demos.creative-tim.com/paper-dashboard-react/?_ga=2.21767032.2107002604.1623355620-2044946109.1623194032#/admin/dashboard
 
-     npm
+     
 
 
 **Back End**
