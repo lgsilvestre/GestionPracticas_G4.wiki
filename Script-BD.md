@@ -1,1 +1,1 @@
-Welcome to the GestionPracticas_G4 wiki!
+Aqui colocaria mi script, si lo tuviera
