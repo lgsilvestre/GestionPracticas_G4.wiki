@@ -6,9 +6,12 @@ Paso 1: Descarga el proyecto de Git.
 
 Paso 2: Descarga Xampp.
 
-Paso 3: Descargar Script BD.
+Paso 3: Descargar Script BD (Esta en ).
 
-Paso 4: Cargar script en xampp, practicas.
+Paso 4: Cargar script en xampp,
+        4.1) Ingresar a php.myadmin
+        4.2) Crear la tabla practicas (con minusculas).
+        4.3) Cargar Script.
 
 Paso 5: Se debe realzar un "npm-install" en la carpeta del /front-end.
 
